@@ -33,7 +33,7 @@ npm run build
 
 ## Data vozů a napojení feedu
 
-- Vzorová data: `data/vehicles.ts` (19 vozů z aktuální nabídky, nájezdy ojetin jsou ilustrativní).
+- Vzorová data: `data/vehicles.ts` (18 vozů z aktuální nabídky, nájezdy ojetin jsou ilustrativní).
 - Datový model: `lib/types.ts` → typ `Vehicle`.
 - Napojení feedu: upravit jen `getAllVehicles()` v `lib/inventory.ts` (fetch feedu + mapování na `Vehicle`, `revalidate` např. 1 h). Kategorie, značky, detaily, sitemap a strukturovaná data se pak generují samy.
 
@@ -65,3 +65,9 @@ node scripts/stahni-fotky.mjs   # stáhne fotky do public/foto/
 - Napojení formulářů (`LEAD_WEBHOOK_URL`) a měření (GA4 / Sklik / Meta).
 - Napojení feedu skladových vozů.
 - Kompletní mapa 301 přesměrování ze starého webu.
+
+## Design
+
+- Typografie: Fraunces (nadpisy, serif) + Manrope (text), obě s plnou podporou češtiny.
+- Barvy a animace jsou v `app/globals.css` (`@theme`). Animace respektují `prefers-reduced-motion`.
+- Fotky: web teď používá to, co je na hykro.cz a pujcovna.hykro.cz. Lifestyle fotek z cest je tam málo, takže **nejvíc by web posunulo 10–20 kvalitních fotek vozů v přírodě** (hero, sekce Inspirace, kategorie). Stačí je nahrát do `public/foto/` a upravit cesty v `lib/img.ts`.

@@ -19,11 +19,11 @@ export default function GuidesPage() {
       <section className="py-16">
         <div className="container-x grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {guides.map((g) => (
-            <article key={g.slug} className="group overflow-hidden rounded-3xl border border-slate-200">
+            <article key={g.slug} className="group overflow-hidden rounded-[28px] bg-white ring-1 ring-navy-900/5">
               <Link href={`/poradna/${g.slug}/`}>
                 <div className="relative aspect-[16/9]"><Image src={img(g.image)} alt="" fill sizes="(min-width:1024px) 33vw, 50vw" className="object-cover" /></div>
                 <div className="p-6">
-                  <h2 className="text-xl font-extrabold leading-snug text-navy-900 group-hover:text-brand-600">{g.title}</h2>
+                  <h2 className="font-display text-2xl font-normal leading-snug text-navy-900 group-hover:text-sunset-500">{g.title}</h2>
                   <p className="mt-3 text-[15px] text-slate-600">{g.description}</p>
                   <p className="mt-4 text-sm font-semibold text-brand-600">{g.readingMin} min čtení →</p>
                 </div>

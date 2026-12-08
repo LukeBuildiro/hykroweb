@@ -185,7 +185,7 @@ export const landings: Record<string, Landing> = {
     title: "Integrované obytné vozy (integrály) – Knaus, Carado, Kabe | Hykro",
     description: "Integrované obytné vozy Knaus L!VE I, Carado I a Kabe s panoramatickým výhledem a nejvyšším komfortem. Prodej nových i ojetých integrálů v Praze.",
     lead: "Integrál nabízí panoramatický výhled, velký salon s otočnými sedadly a stahovací lůžko nad kabinou. Je to volba pro ty, kdo v obytném voze tráví týdny.",
-    image: "photo-ct-9094--.jpg",
+    image: "photo-pg-6605---.jpg",
     query: { categories: ["integrovane"] },
     showConditionFilter: true,
     subnav: motorhomeSub,

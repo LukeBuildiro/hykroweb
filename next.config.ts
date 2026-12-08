@@ -3,7 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   trailingSlash: true,
   images: {
-    remotePatterns: [{ protocol: "https", hostname: "www.hykro.cz" }],
+    remotePatterns: [
+      { protocol: "https", hostname: "www.hykro.cz" },
+      { protocol: "https", hostname: "pujcovna.hykro.cz" },
+    ],
     formats: ["image/avif", "image/webp"],
   },
   async redirects() {

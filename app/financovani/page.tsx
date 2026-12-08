@@ -45,7 +45,7 @@ export default function FinancePage() {
             ["Schválení do 24 hodin", "Vše vyřídíme na jednom místě, bez zbytečné administrativy."],
           ].map(([t, d]) => (
             <div key={t} className="rounded-3xl bg-sand-50 p-7">
-              <h2 className="text-2xl font-extrabold text-navy-900">{t}</h2>
+              <h2 className="font-display text-3xl font-normal text-navy-900">{t}</h2>
               <p className="mt-2 text-slate-700">{d}</p>
             </div>
           ))}
@@ -59,7 +59,7 @@ export default function FinancePage() {
             {examples.map((e) => {
               const p = payment(e.price);
               return (
-                <div key={e.name} className="rounded-3xl border border-slate-200 p-7">
+                <div key={e.name} className="rounded-[28px] bg-white ring-1 ring-navy-900/5 p-7">
                   <p className="eyebrow">{e.type}</p>
                   <h3 className="mt-2 text-xl font-extrabold text-navy-900">{e.name}</h3>
                   <dl className="mt-4 space-y-2 text-[15px]">

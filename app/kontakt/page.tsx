@@ -31,7 +31,7 @@ export default function ContactPage() {
             <a href={`mailto:${company.email}`} className="mt-3 block">{company.email}</a>
             <a href={company.mapUrl} target="_blank" rel="noopener" className="btn-ghost mt-6">Navigovat</a>
           </div>
-          <div className="rounded-3xl border border-slate-200 p-7">
+          <div className="rounded-[28px] bg-white ring-1 ring-navy-900/5 p-7">
             <h2 className="text-xl font-extrabold text-navy-900">Otevírací doba</h2>
             <dl className="mt-4 space-y-3 text-[15px]">
               <div><dt className="font-semibold text-navy-900">Prodej vozidel</dt><dd className="text-slate-600">{company.hoursSales}, So–Ne zavřeno</dd></div>
@@ -39,7 +39,7 @@ export default function ContactPage() {
               <div><dd className="text-sm text-slate-500">Státní svátky zavřeno. Prohlídku mimo otevírací dobu lze domluvit předem.</dd></div>
             </dl>
           </div>
-          <div className="rounded-3xl border border-slate-200 p-7 text-[15px] text-slate-600">
+          <div className="rounded-[28px] bg-white ring-1 ring-navy-900/5 p-7 text-[15px] text-slate-600">
             <h2 className="text-xl font-extrabold text-navy-900">Fakturační údaje</h2>
             <p className="mt-4"><strong className="text-navy-900">{company.name}</strong><br />Ořešská 873, 155 00 Praha 5 – Řeporyje<br />IČ: {company.ico}, DIČ: {company.dic}</p>
             <p className="mt-3 text-sm">Zapsáno v obchodním rejstříku u Městského soudu v Praze, oddíl C, vložka 68135.</p>

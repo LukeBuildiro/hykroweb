@@ -98,10 +98,10 @@ export default async function VehiclePage({ params }: Props) {
         <Gallery images={v.images} alt={name} />
         <div>
           <p className="text-sm font-semibold uppercase tracking-wider text-slate-500">{cat.singular} · {v.condition === "new" ? "nový vůz" : "ojetý vůz"} · {v.year}</p>
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl">{name}</h1>
-          <div className="mt-6 rounded-3xl bg-sand-50 p-6">
+          <h1 className="mt-3 font-display text-4xl font-light leading-tight tracking-tight text-navy-900 sm:text-5xl">{name}</h1>
+          <div className="mt-6 rounded-[28px] bg-white p-7 shadow-xl shadow-navy-900/5 ring-1 ring-navy-900/5">
             {discount > 0 && <p className="text-slate-400 line-through">{formatPrice(v.originalPrice!)}</p>}
-            <p className="text-4xl font-extrabold text-navy-900">{formatPrice(v.price)}</p>
+            <p className="font-display text-5xl font-light text-navy-900">{formatPrice(v.price)}</p>
             <p className="text-sm text-slate-500">cena včetně 21 % DPH</p>
             {discount > 0 && <p className="mt-3 inline-block rounded-full bg-green-50 px-3 py-1 text-sm font-bold text-green-700">Sleva {formatPrice(discount)}</p>}
             <p className="mt-4 text-sm text-slate-600">Financování od 5,6 % ročně nebo cashback 20 000 Kč. <Link href="/financovani/" className="font-semibold text-brand-600 underline">Spočítat splátky</Link></p>
@@ -122,7 +122,7 @@ export default async function VehiclePage({ params }: Props) {
 
       <section className="container-x grid gap-10 pb-16 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <h2 className="text-2xl font-extrabold text-navy-900">O voze</h2>
+          <h2 className="font-display text-3xl font-normal text-navy-900">O voze</h2>
           <p className="mt-4 text-[17px] leading-relaxed text-slate-700">
             {v.description ??
               `${name} je ${v.condition === "new" ? "nový" : "ojetý"} ${cat.singular.toLowerCase()} z roku ${v.year} s ${v.berths} místy na spaní a délkou ${formatNumber(v.lengthCm / 100)} m${v.chassis ? ` na podvozku ${v.chassis}` : ""}. Vůz si můžete prohlédnout v našem areálu v Praze-Řeporyjích. Rádi vám ho ukážeme, vysvětlíme ovládání a připravíme nabídku financování nebo výkupu vašeho stávajícího vozu.`}
@@ -143,7 +143,7 @@ export default async function VehiclePage({ params }: Props) {
           </table>
           {brand && <p className="mt-6 text-slate-600">Více o značce: <Link href={`/znacky/${brand.key}/`} className="font-semibold text-brand-600 underline">{brand.name}</Link></p>}
         </div>
-        <aside id="poptavka" className="h-fit scroll-mt-28 rounded-3xl border border-slate-200 p-6 lg:sticky lg:top-28">
+        <aside id="poptavka" className="h-fit scroll-mt-28 rounded-[28px] bg-white p-7 shadow-xl shadow-navy-900/5 ring-1 ring-navy-900/5 lg:sticky lg:top-28">
           <h2 className="text-xl font-extrabold text-navy-900">Domluvte si prohlídku</h2>
           <p className="mt-2 text-sm text-slate-600">Ozveme se vám nejpozději další pracovní den. Nebo volejte {salesTeam[0].name} na {salesTeam[0].phone}.</p>
           <div className="mt-6">
@@ -153,7 +153,7 @@ export default async function VehiclePage({ params }: Props) {
       </section>
 
       {similar.length > 0 && (
-        <section className="bg-sand-50 py-16">
+        <section className="bg-sand-100 py-20">
           <div className="container-x">
             <h2 className="h-section">Podobné vozy</h2>
             <div className="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">{similar.map((s) => <VehicleCard key={s.id} v={s} />)}</div>

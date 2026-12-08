@@ -45,7 +45,7 @@ export default function ServicePage() {
           <h2 className="h-section">S čím vám pomůžeme</h2>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s) => (
-              <div key={s.t} className="rounded-3xl border border-slate-200 p-6">
+              <div key={s.t} className="rounded-[28px] bg-white ring-1 ring-navy-900/5 p-6">
                 <h3 className="text-lg font-bold text-navy-900">{s.t}</h3>
                 <p className="mt-2 text-[15px] text-slate-600">{s.d}</p>
               </div>

@@ -34,9 +34,9 @@ export default function BuyoutPage() {
       <section className="py-16">
         <div className="container-x grid gap-6 md:grid-cols-3">
           {options.map((o) => (
-            <div key={o.t} className="rounded-3xl border border-slate-200 p-7">
+            <div key={o.t} className="rounded-[28px] bg-white ring-1 ring-navy-900/5 p-7">
               <p className="eyebrow">{o.lead}</p>
-              <h2 className="mt-2 text-2xl font-extrabold text-navy-900">{o.t}</h2>
+              <h2 className="mt-2 font-display text-3xl font-normal text-navy-900">{o.t}</h2>
               <p className="mt-3 text-slate-700">{o.d}</p>
             </div>
           ))}

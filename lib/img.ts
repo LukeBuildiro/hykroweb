@@ -22,6 +22,12 @@ export const photos = {
   about2: "dlouhodobe-zkusenosti-photo-pg-3869-860-528-.jpg",
   buyout: "v1-photo-pg-7055-860-528-.png",
   interior: "assets/front/images/picture-menu-simple.jpg",
+  cliffsVan: "https://pujcovna.hykro.cz/wp-content/themes/hykro-pujcovna/build/images/pujcovna-obytnych-vozu.2f296e04.jpg",
+  coastVan: "knaus-van-ti-photo-pg-6793-769-321-.jpg",
+  cutoutVan: "https://pujcovna.hykro.cz/wp-content/themes/hykro-pujcovna/img/kategorie/obytnadodavka.jpg",
+  cutoutIntegral: "https://pujcovna.hykro.cz/wp-content/themes/hykro-pujcovna/img/kategorie/integral.jpg",
+  cutoutCaravan: "https://pujcovna.hykro.cz/wp-content/themes/hykro-pujcovna/img/kategorie/karavan.jpg",
+  cutoutDuo: "photo-pg-6888---.png",
   logo: "assets/front/images/logo.svg",
   logoFooter: "assets/front/images/logo-footer.svg",
 };

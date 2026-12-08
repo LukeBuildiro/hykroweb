@@ -23,11 +23,11 @@ export default function VehicleList({ vehicles, showConditionFilter }: { vehicle
     return out;
   }, [vehicles, brand, cond, berths, sort]);
 
-  const sel = "h-11 rounded-full border border-slate-200 bg-white px-4 text-sm font-medium text-navy-900 focus:border-brand-500 focus:outline-none";
+  const sel = "h-11 rounded-full border border-sand-200 bg-sand-50 px-4 text-sm font-medium text-navy-900 focus:border-brand-500 focus:outline-none";
 
   return (
     <div>
-      <div className="flex flex-wrap items-center gap-3 rounded-3xl bg-sand-50 p-3">
+      <div className="flex flex-wrap items-center gap-3 rounded-[28px] bg-white p-3 shadow-lg shadow-navy-900/5 ring-1 ring-navy-900/5">
         <label className="sr-only" htmlFor="f-brand">Značka</label>
         <select id="f-brand" className={sel} value={brand} onChange={(e) => setBrand(e.target.value)}>
           <option value="">Všechny značky</option>

@@ -71,7 +71,7 @@ export const sampleVehicles: Vehicle[] = [
     category: "integrovane", year: 2025, price: 2490000, seats: 4, berths: 4, lengthCm: 741,
     chassis: "Fiat Ducato", fuel: "nafta", transmission: "manuální",
     features: ["panoramatické čelní sklo", "oddělená lůžka vzadu", "stahovací lůžko nad kabinou", "velká garáž"],
-    images: ["photo-ct-9094--.jpg"], badges: ["novinka"],
+    images: ["https://pujcovna.hykro.cz/wp-content/themes/hykro-pujcovna/img/kategorie/integral.jpg", "photo-ct-9094--.jpg"], badges: ["novinka"],
     description: "Integrovaný vůz s velkým výhledem a stahovacím lůžkem nad kabinou. Vzorový záznam bez skladového čísla.",
   },
   // ---------- OJETÉ ----------
@@ -130,13 +130,5 @@ export const sampleVehicles: Vehicle[] = [
     chassis: "Fiat Ducato", fuel: "nafta", transmission: "manuální",
     features: ["edice EDITION24 s rozšířenou výbavou", "WC s elektrickým splachováním", "baterie AGM 95 Ah"],
     images: ct([23323, 23328, 23327, 23325, 23324, 23326, 23329, 23330]), tour360: "https://carado.com/gb/en_GB/photosphere-image/16074", badges: ["skladem"],
-  },
-  {
-    id: "212", slug: "kabe-travel-master-imperial-810-lgb-212", condition: "used", brand: "kabe", model: "Travel Master Imperial RI 810 LGB", series: "Travel Master",
-    category: "integrovane", year: 2022, price: 3290000, seats: 4, berths: 4, lengthCm: 810, mileageKm: 31000,
-    chassis: "Mercedes-Benz Sprinter", fuel: "nafta", transmission: "automatická",
-    features: ["teplovodní podlahové topení", "zimní izolace", "oddělená lůžka", "automatická převodovka"],
-    images: ["photo-ct-17425--.jpg"], badges: ["skladem"],
-    description: "Švédský integrovaný vůz stavěný pro celoroční provoz. Vzorový záznam, parametry jsou orientační.",
   },
 ];
