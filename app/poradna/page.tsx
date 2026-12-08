@@ -1,0 +1,38 @@
+import Image from "next/image";
+import Link from "next/link";
+import { guides } from "@/lib/guides";
+import { pageMeta } from "@/lib/meta";
+import { img } from "@/lib/img";
+import PageHero from "@/components/PageHero";
+import ContactCta from "@/components/ContactCta";
+
+export const metadata = pageMeta({
+  title: "Poradna – jak vybrat a provozovat obytný vůz a karavan | Hykro",
+  description: "Praktické návody pro karavanisty: jak vybrat obytný vůz, rozdíly alkovna/polointegrál/integrál, řidičák B a 3,5 t, zazimování, financování a pojištění.",
+  path: "/poradna/",
+});
+
+export default function GuidesPage() {
+  return (
+    <>
+      <PageHero title="Poradna karavanisty" lead="Za 30 let jsme odpověděli na tisíce otázek. Ty nejčastější jsme sepsali do praktických návodů." crumbs={[{ name: "Poradna", href: "/poradna/" }]} />
+      <section className="py-16">
+        <div className="container-x grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {guides.map((g) => (
+            <article key={g.slug} className="group overflow-hidden rounded-3xl border border-slate-200">
+              <Link href={`/poradna/${g.slug}/`}>
+                <div className="relative aspect-[16/9]"><Image src={img(g.image)} alt="" fill sizes="(min-width:1024px) 33vw, 50vw" className="object-cover" /></div>
+                <div className="p-6">
+                  <h2 className="text-xl font-extrabold leading-snug text-navy-900 group-hover:text-brand-600">{g.title}</h2>
+                  <p className="mt-3 text-[15px] text-slate-600">{g.description}</p>
+                  <p className="mt-4 text-sm font-semibold text-brand-600">{g.readingMin} min čtení →</p>
+                </div>
+              </Link>
+            </article>
+          ))}
+        </div>
+      </section>
+      <ContactCta title="Nenašli jste odpověď?" text="Zavolejte nebo napište, naši prodejci i servisní technici vám rádi poradí." />
+    </>
+  );
+}
