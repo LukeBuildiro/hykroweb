@@ -57,6 +57,17 @@ em, i { font-style: normal; }
 .prose-hykro table { @apply my-8 w-full overflow-hidden rounded-2xl border-collapse bg-white text-left text-sm shadow-sm; }
 .prose-hykro th { @apply bg-navy-900 p-4 font-semibold text-white; }
 .prose-hykro td { @apply border-b border-sand-100 p-4 align-top; }
+.prose-hykro tbody tr:nth-child(even) td { @apply bg-sand-50/60; }
+.prose-hykro tbody tr:last-child td { @apply border-b-0; }
+.prose-hykro caption { @apply caption-top pb-3 text-left text-sm font-semibold text-slate-500; }
+.prose-hykro .table-wrap { @apply my-8 overflow-x-auto; }
+.prose-hykro .table-wrap table { @apply my-0 min-w-[560px]; }
+.prose-hykro h2, .prose-hykro h3 { scroll-margin-top: 130px; }
+.prose-hykro figure { @apply my-10; }
+.prose-hykro figure img { @apply aspect-[16/9] w-full rounded-3xl bg-sand-100 object-cover; }
+.prose-hykro figcaption { @apply mt-3 text-sm leading-relaxed text-slate-500; }
+.prose-hykro .callout { @apply my-8 rounded-2xl border-l-4 border-accent-500 bg-accent-500/10 p-5 text-[16px] leading-relaxed; }
+.prose-hykro .note { @apply text-sm leading-relaxed text-slate-500; }
 
 /* Postupné objevování při scrollu */
 [data-reveal] { opacity: 0; transform: translateY(32px); transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--reveal-delay, 0ms); }

@@ -1,4 +1,5 @@
 import { photos } from "./img";
+import { flagshipGuide } from "./guide-flagship";
 
 export type Guide = {
   slug: string;
@@ -8,13 +9,17 @@ export type Guide = {
   lead: string;
   image: string;
   updated: string; // ISO
+  published?: string; // ISO
+  featured?: boolean; // vlajkový článek (zvýrazněný v poradně)
+  author?: { name: string; url: string; role: string; bio: string };
+  takeaways?: string[]; // box „Co se dozvíte / v kostce“
   readingMin: number;
   body: string; // HTML (vlastní obsah)
   faq?: { q: string; a: string }[];
   related?: { label: string; href: string }[];
 };
 
-export const guides: Guide[] = [
+const baseGuides: Guide[] = [
   {
     slug: "alkovna-polointegral-integral-rozdily",
     title: "Alkovna, polointegrál, nebo integrál? Rozdíly a pro koho se který hodí",
@@ -310,6 +315,8 @@ export const guides: Guide[] = [
     related: [{ label: "Financování a vzorové kalkulace", href: "/financovani/" }],
   },
 ];
+
+export const guides: Guide[] = [flagshipGuide, ...baseGuides];
 
 export function getGuide(slug: string) {
   return guides.find((g) => g.slug === slug);
