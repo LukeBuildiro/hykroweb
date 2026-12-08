@@ -25,7 +25,7 @@ export default function ContactPage() {
         <div className="container-x grid gap-10 lg:grid-cols-3">
           <div className="rounded-3xl bg-navy-900 p-7 text-white">
             <h2 className="text-xl font-extrabold">Prodej a servis</h2>
-            <address className="mt-4 not-italic text-white/85">{company.street}<br />{company.zip} {company.city}</address>
+            <address className="mt-4 not- text-white/85">{company.street}<br />{company.zip} {company.city}</address>
             <a href={company.phoneHref} className="mt-5 block text-2xl font-extrabold text-accent-500">{company.phone}</a>
             <p className="text-sm text-white/70">bezplatná linka</p>
             <a href={`mailto:${company.email}`} className="mt-3 block">{company.email}</a>

@@ -46,7 +46,7 @@ export default async function GuidePage({ params }: Props) {
       <article>
         <header className="container-x max-w-4xl pt-10">
           <Breadcrumbs items={[{ name: "Poradna", href: "/poradna/" }, { name: g.title, href: `/poradna/${g.slug}/` }]} />
-          <h1 className="mt-8 font-display text-5xl font-light leading-[1.05] tracking-tight text-navy-900 sm:text-6xl">{g.title}</h1>
+          <h1 className="mt-8 font-display text-5xl font-bold leading-[1.05] tracking-tight text-navy-900 sm:text-6xl">{g.title}</h1>
           <p className="mt-5 text-xl leading-relaxed text-slate-600">{g.lead}</p>
           <p className="mt-4 text-sm text-slate-500">Aktualizováno <time dateTime={g.updated}>{new Date(g.updated).toLocaleDateString("cs-CZ")}</time> · {g.readingMin} min čtení · Tým Hykro</p>
         </header>

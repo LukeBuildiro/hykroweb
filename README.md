@@ -68,6 +68,7 @@ node scripts/stahni-fotky.mjs   # stáhne fotky do public/foto/
 
 ## Design
 
-- Typografie: Fraunces (nadpisy, serif) + Manrope (text), obě s plnou podporou češtiny.
+- Typografie: Plus Jakarta Sans (nadpisy) + Inter (text), bez kurzívy, obě s plnou podporou češtiny.
+- Ikony: lucide-react. Výbava se k ikonám a skupinám páruje v lib/features.ts.
 - Barvy a animace jsou v `app/globals.css` (`@theme`). Animace respektují `prefers-reduced-motion`.
 - Fotky: web teď používá to, co je na hykro.cz a pujcovna.hykro.cz. Lifestyle fotek z cest je tam málo, takže **nejvíc by web posunulo 10–20 kvalitních fotek vozů v přírodě** (hero, sekce Inspirace, kategorie). Stačí je nahrát do `public/foto/` a upravit cesty v `lib/img.ts`.

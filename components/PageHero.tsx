@@ -16,7 +16,7 @@ export default function PageHero({ title, lead, crumbs, image, children }: { tit
       )}
       <div className="container-x relative py-16 sm:py-24">
         <Breadcrumbs items={crumbs} light />
-        <h1 className="mt-8 max-w-4xl animate-fade-up font-display text-5xl font-light leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">{title}</h1>
+        <h1 className="mt-8 max-w-4xl animate-fade-up font-display text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">{title}</h1>
         {lead && <p className="mt-6 max-w-2xl animate-fade-up text-lg leading-relaxed text-white/80 [animation-delay:150ms]">{lead}</p>}
         {children && <div className="mt-9 flex animate-fade-up flex-wrap gap-3 [animation-delay:300ms]">{children}</div>}
       </div>

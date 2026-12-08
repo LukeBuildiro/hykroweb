@@ -36,7 +36,7 @@ export default function BuyoutPage() {
           {options.map((o) => (
             <div key={o.t} className="rounded-[28px] bg-white ring-1 ring-navy-900/5 p-7">
               <p className="eyebrow">{o.lead}</p>
-              <h2 className="mt-2 font-display text-3xl font-normal text-navy-900">{o.t}</h2>
+              <h2 className="mt-2 font-display text-3xl font-bold text-navy-900">{o.t}</h2>
               <p className="mt-3 text-slate-700">{o.d}</p>
             </div>
           ))}

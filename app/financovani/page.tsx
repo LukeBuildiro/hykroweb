@@ -45,7 +45,7 @@ export default function FinancePage() {
             ["Schválení do 24 hodin", "Vše vyřídíme na jednom místě, bez zbytečné administrativy."],
           ].map(([t, d]) => (
             <div key={t} className="rounded-3xl bg-sand-50 p-7">
-              <h2 className="font-display text-3xl font-normal text-navy-900">{t}</h2>
+              <h2 className="font-display text-3xl font-bold text-navy-900">{t}</h2>
               <p className="mt-2 text-slate-700">{d}</p>
             </div>
           ))}

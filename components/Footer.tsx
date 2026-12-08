@@ -41,12 +41,12 @@ export default function Footer() {
     <footer className="bg-navy-950 text-white/70">
       <div className="container-x grid gap-10 py-16 md:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
-          <p className="font-display text-5xl font-light text-white">Hykro</p>
-          <p className="mt-2 font-display text-lg italic text-accent-500">{company.slogan}</p>
+          <p className="font-display text-5xl font-bold text-white">Hykro</p>
+          <p className="mt-2 font-display text-lg text-accent-500">{company.slogan}</p>
           <p className="mt-6 max-w-sm text-[15px] leading-relaxed">
             Autorizovaný prodejce a servis karavanů a obytných vozů v Praze. Od roku {company.founded} jsme prodali přes 2 500 vozů.
           </p>
-          <address className="mt-6 space-y-1 text-[15px] not-italic">
+          <address className="mt-6 space-y-1 text-[15px] not-">
             <p className="font-semibold text-white">{company.name}</p>
             <p>{company.street}, {company.zip} {company.city}</p>
             <p><a href={company.phoneHref} className="font-semibold text-accent-500 hover:underline">{company.phone}</a> (zdarma) · <a href={`mailto:${company.email}`} className="hover:text-white">{company.email}</a></p>

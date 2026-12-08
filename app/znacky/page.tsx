@@ -21,7 +21,7 @@ export default function BrandsPage() {
           {brands.map((b) => (
             <Link key={b.key} href={`/znacky/${b.key}/`} className="group flex flex-col rounded-[28px] bg-white ring-1 ring-navy-900/5 p-6 transition hover:shadow-xl hover:shadow-navy-900/10">
               <div className="flex h-16 items-center">
-                {b.logo ? <Image src={img(b.logo)} alt={`Logo ${b.name}`} width={160} height={48} className="h-12 w-auto object-contain" /> : <span className="font-display text-3xl font-normal text-navy-900">{b.name}</span>}
+                {b.logo ? <Image src={img(b.logo)} alt={`Logo ${b.name}`} width={160} height={48} className="h-12 w-auto object-contain" /> : <span className="font-display text-3xl font-bold text-navy-900">{b.name}</span>}
               </div>
               <h2 className="mt-4 text-xl font-extrabold text-navy-900 group-hover:text-brand-600">{b.name}</h2>
               <p className="mt-1 text-sm text-slate-500">{b.country} · {b.types}</p>

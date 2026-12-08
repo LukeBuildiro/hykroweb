@@ -23,7 +23,7 @@ export default function GuidesPage() {
               <Link href={`/poradna/${g.slug}/`}>
                 <div className="relative aspect-[16/9]"><Image src={img(g.image)} alt="" fill sizes="(min-width:1024px) 33vw, 50vw" className="object-cover" /></div>
                 <div className="p-6">
-                  <h2 className="font-display text-2xl font-normal leading-snug text-navy-900 group-hover:text-sunset-500">{g.title}</h2>
+                  <h2 className="font-display text-2xl font-bold leading-snug text-navy-900 group-hover:text-sunset-500">{g.title}</h2>
                   <p className="mt-3 text-[15px] text-slate-600">{g.description}</p>
                   <p className="mt-4 text-sm font-semibold text-brand-600">{g.readingMin} min čtení →</p>
                 </div>

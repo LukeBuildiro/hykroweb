@@ -55,8 +55,8 @@ export default async function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-navy-950/40" />
         <div className="container-x relative pb-14 pt-40 sm:pb-20">
           <p className="eyebrow animate-fade-up text-accent-500!">Od roku {company.founded} · Praha</p>
-          <h1 className="mt-6 max-w-4xl animate-fade-up font-display text-5xl font-light leading-[0.98] tracking-tight [animation-delay:120ms] sm:text-7xl lg:text-[88px]">
-            Obytné vozy a karavany <em className="font-normal italic text-accent-500">pro cesty bez&nbsp;hranic</em>
+          <h1 className="mt-6 max-w-4xl animate-fade-up font-display text-5xl font-extrabold leading-[1.02] [animation-delay:120ms] sm:text-6xl lg:text-7xl">
+            Obytné vozy a karavany <em className="font-normal text-accent-500">pro cesty bez&nbsp;hranic</em>
           </h1>
           <p className="mt-7 max-w-xl animate-fade-up text-lg leading-relaxed text-white/80 [animation-delay:240ms]">
             Přes 100 nových i ojetých vozů skladem, autorizovaný servis a lidé, kteří karavaningem žijí třicet let. Najděte vůz, se kterým budete doma kdekoli.
@@ -68,7 +68,7 @@ export default async function HomePage() {
             {[["30 let", "zkušeností"], ["2 500+", "prodaných vozů"], ["100+", "vozů skladem"], ["8", "evropských značek"]].map(([n, l]) => (
               <div key={l}>
                 <dt className="sr-only">{l}</dt>
-                <dd className="font-display text-4xl font-light">{n}</dd>
+                <dd className="font-display text-4xl font-bold">{n}</dd>
                 <dd className="mt-1 text-xs uppercase tracking-[0.18em] text-white/60">{l}</dd>
               </div>
             ))}
@@ -80,7 +80,7 @@ export default async function HomePage() {
       <section aria-label="Značky" className="overflow-hidden border-b border-navy-900/10 bg-sand-50 py-7">
         <div className="flex w-max animate-marquee gap-16 whitespace-nowrap hover:[animation-play-state:paused]">
           {[...brands, ...brands].map((b, i) => (
-            <Link key={`${b.key}-${i}`} href={`/znacky/${b.key}/`} aria-hidden={i >= brands.length} tabIndex={i >= brands.length ? -1 : undefined} className="font-display text-3xl font-light italic text-navy-900/45 transition hover:text-navy-900">
+            <Link key={`${b.key}-${i}`} href={`/znacky/${b.key}/`} aria-hidden={i >= brands.length} tabIndex={i >= brands.length ? -1 : undefined} className="font-display text-3xl font-bold text-navy-900/45 transition hover:text-navy-900">
               {b.name}
             </Link>
           ))}
@@ -92,7 +92,7 @@ export default async function HomePage() {
         <div className="container-x grid items-center gap-16 lg:grid-cols-[1fr_1.1fr]">
           <Reveal>
             <p className="eyebrow">Život je cesta</p>
-            <h2 className="h-section mt-5">Kde zaparkujete, <em className="italic text-sunset-500">tam jste doma.</em></h2>
+            <h2 className="h-section mt-5">Kde zaparkujete, <em className=" text-sunset-500">tam jste doma.</em></h2>
             <p className="mt-7 text-lg leading-relaxed text-slate-600">
               Ranní káva s výhledem na hory, večer u moře a mezi tím jen silnice, která vede tam, kam chcete vy. Obytný vůz není jen auto. Je to svoboda, kterou si nesete s sebou.
             </p>
@@ -112,7 +112,7 @@ export default async function HomePage() {
               <Image src={img(photos.coastVan)} alt="Obytný vůz Knaus u moře" fill sizes="25vw" className="object-cover" />
             </Reveal>
             <div className="absolute -bottom-4 left-0 hidden animate-float rounded-3xl bg-navy-900 px-6 py-5 text-white shadow-xl sm:block">
-              <p className="font-display text-4xl font-light">1996</p>
+              <p className="font-display text-4xl font-bold">1996</p>
               <p className="text-xs uppercase tracking-[0.18em] text-white/60">s vámi na cestách</p>
             </div>
           </div>
@@ -131,7 +131,7 @@ export default async function HomePage() {
               <Reveal key={p.href} delay={i * 100}>
                 <Link href={p.href} className={`group relative flex h-full min-h-[380px] flex-col overflow-hidden rounded-[32px] bg-gradient-to-br ${p.tone} p-8 transition duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-navy-900/15 sm:p-10`}>
                   <p className="text-xs font-bold uppercase tracking-[0.2em] text-sunset-500">{p.kicker}</p>
-                  <h3 className="mt-3 max-w-sm font-display text-3xl font-normal leading-tight text-navy-900 sm:text-4xl">{p.title}</h3>
+                  <h3 className="mt-3 max-w-sm font-display text-3xl font-bold leading-tight text-navy-900 sm:text-4xl">{p.title}</h3>
                   <p className="mt-3 max-w-xs text-slate-600">{p.text}</p>
                   <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-navy-900">
                     {p.cta} <span className="transition group-hover:translate-x-1" aria-hidden>→</span>
@@ -152,7 +152,7 @@ export default async function HomePage() {
           <Reveal className="flex flex-wrap items-end justify-between gap-6">
             <div>
               <p className="eyebrow text-accent-500!">Skladem ihned</p>
-              <h2 className="mt-5 font-display text-4xl font-light leading-tight sm:text-5xl">Vozy připravené <em className="italic text-accent-500">vyrazit</em></h2>
+              <h2 className="mt-5 font-display text-4xl font-bold leading-tight sm:text-5xl">Vozy připravené <em className=" text-accent-500">vyrazit</em></h2>
               <p className="mt-4 max-w-xl text-white/70">Skladové a předváděcí vozy se zvýhodněním až stovky tisíc korun. Prohlédnout si je můžete ještě tento týden.</p>
             </div>
             <Link href="/nove-vozy/" className="btn-ghost">Celá nabídka</Link>
@@ -172,7 +172,7 @@ export default async function HomePage() {
         <Image src={img(photos.cliffsVan)} alt="" fill sizes="100vw" className="object-cover opacity-60" />
         <div className="absolute inset-0 bg-gradient-to-b from-navy-950/70 via-navy-950/30 to-navy-950/80" />
         <Reveal className="container-x relative text-center">
-          <p className="mx-auto max-w-4xl font-display text-4xl font-light italic leading-tight sm:text-6xl">
+          <p className="mx-auto max-w-4xl font-display text-4xl font-bold leading-tight sm:text-6xl">
             „Nejkrásnější místa na mapě nemají adresu. Mají jen dobré parkování.“
           </p>
           <p className="mt-8 text-sm uppercase tracking-[0.25em] text-white/60">Tým Hykro · karavaningem žijeme od roku 1996</p>
@@ -189,7 +189,7 @@ export default async function HomePage() {
           <ol className="mt-16 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
             {steps.map(([t, d], i) => (
               <Reveal as="li" key={t} delay={i * 120} className="relative border-t border-navy-900/15 pt-8">
-                <span className="font-display text-7xl font-light italic text-accent-500/80">0{i + 1}</span>
+                <span className="font-display text-7xl font-bold text-accent-500/80">0{i + 1}</span>
                 <h3 className="mt-4 text-2xl font-bold text-navy-900">{t}</h3>
                 <p className="mt-3 leading-relaxed text-slate-600">{d}</p>
               </Reveal>
@@ -212,7 +212,7 @@ export default async function HomePage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-8">
                   <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">{s.t}</p>
-                  <h3 className="mt-3 font-display text-3xl font-light leading-tight">{s.h}</h3>
+                  <h3 className="mt-3 font-display text-3xl font-bold leading-tight">{s.h}</h3>
                   <span className="mt-5 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/40 transition group-hover:bg-accent-500 group-hover:text-navy-950" aria-hidden>→</span>
                 </div>
               </Link>
@@ -236,7 +236,7 @@ export default async function HomePage() {
               <Link href={`/poradna/${mainGuide.slug}/`} className="group block">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[32px]"><Image src={img(mainGuide.image)} alt="" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" /></div>
                 <p className="mt-6 text-xs font-bold uppercase tracking-[0.2em] text-slate-500">{mainGuide.readingMin} min čtení</p>
-                <h3 className="mt-2 font-display text-3xl font-normal leading-tight text-navy-900 group-hover:text-sunset-500 sm:text-4xl">{mainGuide.title}</h3>
+                <h3 className="mt-2 font-display text-3xl font-bold leading-tight text-navy-900 group-hover:text-sunset-500 sm:text-4xl">{mainGuide.title}</h3>
               </Link>
             </Reveal>
             <div className="flex flex-col gap-6">
@@ -246,7 +246,7 @@ export default async function HomePage() {
                     <div className="relative aspect-square overflow-hidden rounded-3xl"><Image src={img(g.image)} alt="" fill sizes="160px" className="object-cover transition duration-700 group-hover:scale-110" /></div>
                     <div>
                       <p className="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">{g.readingMin} min</p>
-                      <h3 className="mt-1 font-display text-xl font-normal leading-snug text-navy-900 group-hover:text-sunset-500 sm:text-2xl">{g.title}</h3>
+                      <h3 className="mt-1 font-display text-xl font-bold leading-snug text-navy-900 group-hover:text-sunset-500 sm:text-2xl">{g.title}</h3>
                     </div>
                   </Link>
                 </Reveal>

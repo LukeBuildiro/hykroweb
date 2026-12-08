@@ -14,8 +14,8 @@
   --color-accent-500: #f0a03c;
   --color-accent-600: #dd8619;
   --color-sunset-500: #e2683c;
-  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --animate-kenburns: kenburns 22s ease-out both;
   --animate-marquee: marquee 40s linear infinite;
   --animate-fade-up: fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
@@ -29,6 +29,7 @@
 
 html { scroll-behavior: smooth; }
 body { @apply bg-sand-50 text-slate-800 antialiased; }
+em, i { font-style: normal; }
 ::selection { @apply bg-accent-500 text-navy-950; }
 
 @utility container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8; }
@@ -39,13 +40,13 @@ body { @apply bg-sand-50 text-slate-800 antialiased; }
 @utility btn-ghost { @apply btn border border-white/40 bg-white/5 text-white backdrop-blur-md hover:bg-white/15; }
 @utility btn-outline { @apply btn border border-navy-900/20 text-navy-900 hover:border-navy-900 hover:bg-navy-900 hover:text-white; }
 
-@utility font-display { font-family: var(--font-display); font-optical-sizing: auto; }
+@utility font-display { font-family: var(--font-display); letter-spacing: -0.02em; }
 @utility eyebrow { @apply inline-flex items-center gap-3 text-[12px] font-bold uppercase tracking-[0.22em] text-sunset-500 before:h-px before:w-8 before:bg-current before:content-['']; }
-@utility h-section { @apply font-display text-4xl font-medium leading-[1.05] tracking-tight text-navy-900 sm:text-5xl; }
+@utility h-section { @apply font-display text-3xl font-bold leading-[1.1] text-navy-900 sm:text-[44px]; }
 @utility glass { @apply border border-white/20 bg-white/10 backdrop-blur-xl; }
 
 @utility prose-hykro { @apply max-w-none text-[17px] leading-[1.8] text-slate-700; }
-.prose-hykro h2 { @apply font-display mt-14 mb-4 text-3xl font-medium tracking-tight text-navy-900 sm:text-4xl; }
+.prose-hykro h2 { @apply font-display mt-14 mb-4 text-2xl font-bold text-navy-900 sm:text-3xl; }
 .prose-hykro h3 { @apply mt-8 mb-3 text-xl font-bold text-navy-900; }
 .prose-hykro p { @apply my-4; }
 .prose-hykro ul { @apply my-5 space-y-2.5 pl-0; }

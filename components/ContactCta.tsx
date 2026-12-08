@@ -12,7 +12,7 @@ export default function ContactCta({ title = "Pomůžeme vám vybrat ten pravý 
         <div className="container-x relative grid items-center gap-12 py-20 lg:grid-cols-[1.2fr_1fr]">
           <div>
             <p className="eyebrow text-accent-500!">Jsme tu pro vás</p>
-            <h2 className="mt-5 font-display text-4xl font-light leading-tight sm:text-5xl">{title}</h2>
+            <h2 className="mt-5 font-display text-4xl font-bold leading-tight sm:text-5xl">{title}</h2>
             <p className="mt-5 max-w-xl text-lg text-white/75">{text}</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a href={company.phoneHref} className="btn-primary">Zavolat zdarma {company.phone}</a>
